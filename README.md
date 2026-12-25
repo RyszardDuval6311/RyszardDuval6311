@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm RyszardDuval6311 🌙
 
-<!--
-**RyszardDuval6311/RyszardDuval6311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · Making the web a bit faster
 
-Here are some ideas to get you started:
+Morning! Getting better at Go. Mostly Python & SQL. Enjoys piano.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** R, Bash, Java & Kotlin, Rust, Swift & iOS
+
+**Off-screen:** Never far from robotics. Usually outside when the weather cooperates.
+
+**Who am I:** Backend engineer · C.
+
+**Spoken languages:** Learning Italian & Catalan
+
+That's all for now — have a great day.
